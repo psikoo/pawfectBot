@@ -15,6 +15,7 @@ module.exports = {
 				{ name: 'cat', value: 'cat' },
 				{ name: 'dog', value: 'dog' },
 				{ name: 'owl', value: 'owl' },
+				{ name: 'soap', value: 'soap' },
 			),
 		),
 	async execute(interaction) {
@@ -24,11 +25,14 @@ module.exports = {
 		const dog = '[dog](https://tenor.com/view/water-spray-dog-hose-gif-5915950447361850547 "mwehehhe")';
 		const cat = '[cat](https://klipy.com/gifs/sogged "mwehehhe")';
 		const owl = '[owl](https://tenor.com/view/wet-owl-gif-5658056727679848013 "mwehehhe")';
+		const soap = '[soap](https://tenor.com/view/bubble-bath-pet-lover-funny-gif-24924685 "mwehehhe")';
+
 		let reply = "<@"+targetUser.id+"> get sogged dummy!! "
 
 		if(animal == "dog") reply += dog;
 		if(animal == "cat") reply += cat;
 		if(animal == "owl") reply += owl;
+		if(animal == "soap") reply += soap;
 
 		await interaction.reply({ content: reply, allowedMentions: { parse: [] } });
 	},
